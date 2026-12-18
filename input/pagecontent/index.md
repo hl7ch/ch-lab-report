@@ -4,11 +4,7 @@
 
 Modern medical laboratory techniques aid clinicians in diagnosing, preventing, and treating diseases by analyzing blood, urine, tissue samples, cerebrospinal fluid, exhaled air, and wound secretions utilizing contemporary medical laboratory techniques. In order for the results to be evaluated correctly, a number of requirements must be met, including the correct reproduction of the results of clinical laboratory tests.
 
-<div markdown="1" class="stu-note">
-
 [Changelog](changelog.html) with significant changes, open and closed issues.
-
-</div>
 
 ### Foundation
 
@@ -41,7 +37,7 @@ This implementation guide specifies the exchange format for the comprehensive an
 
 * Observation Profiles: We have proposed some profiles hoping they are useful for the laboratories. These profiles represent laboratory result panels, like CBC panel for automated blood cell count, which corresponds to haematogram II of the 'Analysenliste (AL)'. The use of these panels is not mandatory, they are intended as an aid and template and should be adapted to your own requirements.
 
-**Download**: You can download this implementation guide in [NPM format](https://confluence.hl7.org/display/FHIR/NPM+Package+Specification) from [here](package.tgz).
+**Download**: You can download this implementation guide in [NPM format](https://confluence.hl7.org/display/FHIR/NPM+Package+Specification) from [here](../package.tgz).
 
 ### Must Support
 

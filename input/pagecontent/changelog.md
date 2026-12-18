@@ -1,7 +1,15 @@
 All significant changes to this FHIR implementation guide will be documented on this page.
 
-### STU 3 Sequence - v3.0.0-ballot (unreleased)
-
+### STU 2 Sequence - v2.0.1 (2026-12-18)
+Technical correction: updated dependencies and fixes required by the updated HL7 IG Publisher.
+* Update dependencies
+   * CH Core: 6.0.0 -> 7.0.0 (with hl7.terminology.r4 7.5.0 and hl7.fhir.uv.extensions.r4 5.4.1)
+   * IG template: ch.fhir.ig.template 0.7.1
+* Fixes for QA errors of the IG Publisher 3:
+   * Unique titles for the examples [Hemoglobin (Single Test)](Observation-Hemoglobin.html) and [Hematocrit (Single Test)](Observation-Hematocrit.html)
+   * Heading levels in the narratives of the example patients
+   * Link to the package download on the home page
+   * Build scripts removed from the repository
 
 ### STU 2 Sequence - v2.0.0 (2025-12-16)
 
