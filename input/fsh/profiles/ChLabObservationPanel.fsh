@@ -55,7 +55,7 @@ Description: "Contains nested Laboratory observation results"
 Instance: Hemoglobin
 InstanceOf: ChLabObservationSingleTest
 Usage: #example
-Title: "Hemoglobin"
+Title: "Hemoglobin (Single Test)"
 Description: "Single Laboratory Test Result"
 * status = #final
 * subject = Reference(urn:uuid:6b8a0365-5022-403b-a5a5-8d8680d701ef) "Hans Guggindieluft"
@@ -69,7 +69,7 @@ Description: "Single Laboratory Test Result"
 Instance: Hematocrit
 InstanceOf: ChLabObservationSingleTest
 Usage: #example
-Title: "Hematocrit"
+Title: "Hematocrit (Single Test)"
 Description: "Single Laboratory Test Result"
 * status = #final
 * subject = Reference(urn:uuid:6b8a0365-5022-403b-a5a5-8d8680d701ef) "Hans Guggindieluft"
